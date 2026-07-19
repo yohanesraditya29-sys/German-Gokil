@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>German Master — Verben mit Präpositionen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Ambient drifting preposition tokens -->
+  <div class="token-field" id="tokenField" aria-hidden="true"></div>
+
+  <div class="app" id="app">
+
+    <!-- ============ HOME SCREEN ============ -->
+    <section class="screen screen--home" id="screen-home" data-screen>
+      <div class="flagbar" aria-hidden="true"></div>
+
+      <div class="home-card">
+        <div class="home-card__top">
+          <span class="eyebrow">Deutsch · A2/B1</span>
+          <h1 class="brand">German Master <span class="flag">🇩🇪</span></h1>
+          <p class="subtitle">Verben mit Präpositionen</p>
+        </div>
+
+        <div class="home-stats">
+          <div class="stat">
+            <span class="stat__value" id="statTotal">71</span>
+            <span class="stat__label">Fragen</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value" id="statBest">0%</span>
+            <span class="stat__label">Rekor Akurasi</span>
+          </div>
+        </div>
+
+        <div class="progress-row">
+          <div class="progress-row__labels">
+            <span>Progress</span>
+            <span id="homeProgressPct">0%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="homeProgressFill"></div>
+          </div>
+        </div>
+
+        <button class="btn btn--primary btn--big" id="btnStart">
+          <span>Start Quiz</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+
+        <button class="btn btn--ghost" id="btnResume" hidden>Lanjutkan dari soal terakhir</button>
+
+        <p class="strict-note"><span class="dot dot--red"></span> Strict Mode aktif — jawaban harus <em>identik</em> persis, tanpa toleransi.</p>
+      </div>
+    </section>
+
+    <!-- ============ QUIZ SCREEN ============ -->
+    <section class="screen screen--quiz" id="screen-quiz" data-screen hidden>
+      <header class="quiz-top">
+        <button class="icon-btn" id="btnQuitQuiz" title="Kembali ke Home">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+
+        <div class="quiz-top__mid">
+          <div class="quiz-top__row">
+            <span class="q-counter">Frage <b id="qIndex">1</b> / <span id="qTotal">71</span></span>
+            <span class="xp-pill">⚡ <b id="xpVal">0</b> XP</span>
+          </div>
+          <div class="dot-track" id="dotTrack" aria-hidden="true"></div>
+        </div>
+
+        <button class="icon-btn" id="btnDarkToggle" title="Dark mode">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 3a9 9 0 109 9 7 7 0 01-9-9z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        </button>
+      </header>
+
+      <div class="card-stage">
+        <article class="q-card" id="qCard">
+          <span class="q-card__eyebrow">Indonesia</span>
+          <h2 class="q-card__sentence" id="qSentence">—</h2>
+
+          <div class="hint-row">
+            <button class="hint-btn" id="btnHint">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.6 10.8c.5.4.8 1 .8 1.7V16h5.6v-.5c0-.7.3-1.3.8-1.7A6 6 0 0012 3z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Hint</span>
+            </button>
+            <span class="hint-text" id="hintText"></span>
+          </div>
+
+          <div class="answer-row">
+            <div class="terminal-input" id="terminalInput">
+              <span class="terminal-input__prompt">&gt;</span>
+              <input type="text" id="answerInput" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="tulis jawaban Bahasa Jerman…" />
+              <span class="caret" aria-hidden="true"></span>
+            </div>
+            <button class="btn btn--primary" id="btnCheck">Check</button>
+          </div>
+
+          <!-- Feedback zone -->
+          <div class="feedback" id="feedback" hidden>
+            <div class="feedback__badge" id="feedbackBadge"></div>
+            <div class="diff-block" id="diffBlock" hidden>
+              <span class="diff-block__label">Jawaban benar</span>
+              <div class="diff-line" id="diffLine"></div>
+            </div>
+            <button class="btn btn--primary btn--next" id="btnNext">
+              <span id="btnNextLabel">Next</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ RESULT SCREEN ============ -->
+    <section class="screen screen--result" id="screen-result" data-screen hidden>
+      <div class="result-card">
+        <span class="eyebrow">Selesai</span>
+        <h2 class="result-title" id="resultTitle">Quiz Selesai!</h2>
+
+        <div class="gauge-wrap">
+          <svg class="gauge" viewBox="0 0 160 160">
+            <circle class="gauge__track" cx="80" cy="80" r="70"></circle>
+            <circle class="gauge__fill" id="gaugeFill" cx="80" cy="80" r="70"></circle>
+          </svg>
+          <div class="gauge__center">
+            <span class="gauge__score" id="gaugeScore">0/71</span>
+            <span class="gauge__label">Skor</span>
+          </div>
+        </div>
+
+        <div class="result-stats">
+          <div class="stat">
+            <span class="stat__value" id="resAccuracy">0%</span>
+            <span class="stat__label">Akurasi</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value" id="resXp">0</span>
+            <span class="stat__label">XP Didapat</span>
+          </div>
+        </div>
+
+        <div class="wrong-list" id="wrongList" hidden>
+          <h3 class="wrong-list__title">Soal yang salah</h3>
+          <div class="wrong-list__items" id="wrongItems"></div>
+        </div>
+
+        <div class="result-actions">
+          <button class="btn btn--ghost" id="btnRetryWrong" hidden>Ulangi Soal Salah</button>
+          <button class="btn btn--ghost" id="btnShuffleRestart">Shuffle &amp; Restart</button>
+          <button class="btn btn--primary" id="btnHome">Kembali ke Home</button>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>

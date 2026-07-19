@@ -1,0 +1,428 @@
+[
+  {
+    "id": 1,
+    "indonesia": "Mengenali seseorang dari raut wajahnya.",
+    "answer": "erkennen A + (an + D)",
+    "hint": "e..."
+  },
+  {
+    "id": 2,
+    "indonesia": "Dia menderita akibat sebuah penyakit langka.",
+    "answer": "leiden + (an + D)",
+    "hint": "l..."
+  },
+  {
+    "id": 3,
+    "indonesia": "Dia menderita akibat kondisi cuaca yang buruk.",
+    "answer": "leiden + (unter + D)",
+    "hint": "l..."
+  },
+  {
+    "id": 4,
+    "indonesia": "Kakeknya meninggal karena kanker.",
+    "answer": "sterben + (an + D)",
+    "hint": "s..."
+  },
+  {
+    "id": 5,
+    "indonesia": "Saya ikut serta dalam sebuah kompetisi.",
+    "answer": "teilnehmen + (an + D)",
+    "hint": "t..."
+  },
+  {
+    "id": 6,
+    "indonesia": "Saya ragu akan kejujurannya.",
+    "answer": "zweifeln + (an + D)",
+    "hint": "z..."
+  },
+  {
+    "id": 7,
+    "indonesia": "Saya sering memikirkan tentang masa depan.",
+    "answer": "denken + (an + A)",
+    "hint": "d..."
+  },
+  {
+    "id": 8,
+    "indonesia": "Saya masih ingat tentang liburan musim panas itu.",
+    "answer": "sich erinnern + (an + A)",
+    "hint": "si..."
+  },
+  {
+    "id": 9,
+    "indonesia": "Dia mulai membiasakan diri pada cuaca dingin.",
+    "answer": "sich gewöhnen + (an + A)",
+    "hint": "si..."
+  },
+  {
+    "id": 10,
+    "indonesia": "Saya percaya pada keadilan.",
+    "answer": "glauben + (an + A)",
+    "hint": "g..."
+  },
+  {
+    "id": 11,
+    "indonesia": "Tolong perhatikan tanda lalu lintas itu.",
+    "answer": "achten + (auf + A)",
+    "hint": "a..."
+  },
+  {
+    "id": 12,
+    "indonesia": "Dia memberikan jawaban atas pertanyaan itu.",
+    "answer": "antworten + (auf + A)",
+    "hint": "a..."
+  },
+  {
+    "id": 13,
+    "indonesia": "Saya menantikan liburan berikutnya (yang belum terjadi).",
+    "answer": "sich freuen + (auf + A)",
+    "hint": "si..."
+  },
+  {
+    "id": 14,
+    "indonesia": "Saya senang atas hadiah yang sudah saya terima.",
+    "answer": "sich freuen + (über + A)",
+    "hint": "si..."
+  },
+  {
+    "id": 15,
+    "indonesia": "Kami berharap akan cuaca yang lebih baik besok.",
+    "answer": "hoffen + (auf + A)",
+    "hint": "h..."
+  },
+  {
+    "id": 16,
+    "indonesia": "Dia mengonsentrasikan diri akan ujiannya.",
+    "answer": "sich konzentrieren + (auf + A)",
+    "hint": "si..."
+  },
+  {
+    "id": 17,
+    "indonesia": "Dia mengkhususkan diri akan bidang kedokteran anak.",
+    "answer": "sich spezialisieren + (auf + A)",
+    "hint": "si..."
+  },
+  {
+    "id": 18,
+    "indonesia": "Saya mengandalkan bantuan temanku.",
+    "answer": "sich verlassen + (auf + A)",
+    "hint": "si..."
+  },
+  {
+    "id": 19,
+    "indonesia": "Dia berpantang akan alkohol selama sebulan.",
+    "answer": "verzichten + (auf + A)",
+    "hint": "v..."
+  },
+  {
+    "id": 20,
+    "indonesia": "Saya mempersiapkan diri menghadapi ujian akhir.",
+    "answer": "sich vorbereiten + (auf + A)",
+    "hint": "si..."
+  },
+  {
+    "id": 21,
+    "indonesia": "Kami menunggu bus berikutnya.",
+    "answer": "warten + (auf + A)",
+    "hint": "w..."
+  },
+  {
+    "id": 22,
+    "indonesia": "Timnya terdiri dari sepuluh orang.",
+    "answer": "bestehen + (aus + D)",
+    "hint": "b..."
+  },
+  {
+    "id": 23,
+    "indonesia": "Saya berterima kasih pada guruku untuk bantuannya.",
+    "answer": "sich bedanken + (bei + D) ... (für + A)",
+    "hint": "si..."
+  },
+  {
+    "id": 24,
+    "indonesia": "Dia mengeluh tentang pelayanan restoran itu.",
+    "answer": "sich beschweren + (über + A)",
+    "hint": "si..."
+  },
+  {
+    "id": 25,
+    "indonesia": "Saya minta maaf pada bosku untuk keterlambatan itu.",
+    "answer": "sich entschuldigen + (bei + D) ... (für + A)",
+    "hint": "si..."
+  },
+  {
+    "id": 26,
+    "indonesia": "Saya berterima kasih padanya untuk hadiah itu.",
+    "answer": "danken + D ... (für + A)",
+    "hint": "d..."
+  },
+  {
+    "id": 27,
+    "indonesia": "Dia mengambil keputusan untuk pekerjaan baru itu.",
+    "answer": "sich entscheiden + (für + A)",
+    "hint": "si..."
+  },
+  {
+    "id": 28,
+    "indonesia": "Saya menganggap dia sebagai sahabat terbaikku.",
+    "answer": "halten + A + (für + A)",
+    "hint": "h..."
+  },
+  {
+    "id": 29,
+    "indonesia": "Saya tertarik akan sejarah seni.",
+    "answer": "sich interessieren + (für + A)",
+    "hint": "si..."
+  },
+  {
+    "id": 30,
+    "indonesia": "Mereka berjuang untuk kebebasan.",
+    "answer": "kämpfen + (für + A)",
+    "hint": "k..."
+  },
+  {
+    "id": 31,
+    "indonesia": "Dia memberikan perawatan untuk anak-anak yatim.",
+    "answer": "sorgen + (für + A)",
+    "hint": "s..."
+  },
+  {
+    "id": 32,
+    "indonesia": "Mereka berjuang melawan ketidakadilan.",
+    "answer": "kämpfen + gegen",
+    "hint": "k..."
+  },
+  {
+    "id": 33,
+    "indonesia": "Para mahasiswa memberikan protes melawan kebijakan baru itu.",
+    "answer": "protestieren + gegen",
+    "hint": "p..."
+  },
+  {
+    "id": 34,
+    "indonesia": "Saya keliru dalam hal perhitungan itu.",
+    "answer": "sich irren + (in + D)",
+    "hint": "si..."
+  },
+  {
+    "id": 35,
+    "indonesia": "Rapat itu mulai dengan sebuah presentasi singkat.",
+    "answer": "anfangen + (mit + D)",
+    "hint": "a..."
+  },
+  {
+    "id": 36,
+    "indonesia": "Dia berhenti dengan kebiasaan merokoknya.",
+    "answer": "aufhören + (mit + D)",
+    "hint": "a..."
+  },
+  {
+    "id": 37,
+    "indonesia": "Dia menyibukkan diri dengan proyek barunya.",
+    "answer": "sich befassen + (mit + D)",
+    "hint": "si..."
+  },
+  {
+    "id": 38,
+    "indonesia": "Kursus itu mulai dengan pengenalan tata bahasa.",
+    "answer": "beginnen + (mit + D)",
+    "hint": "b..."
+  },
+  {
+    "id": 39,
+    "indonesia": "Saya menyibukkan diri dengan riset ilmiah.",
+    "answer": "sich beschäftigen + (mit + D)",
+    "hint": "si..."
+  },
+  {
+    "id": 40,
+    "indonesia": "Guru itu membandingkan hasil ujian dengan tahun lalu.",
+    "answer": "vergleichen A + (mit + D)",
+    "hint": "v..."
+  },
+  {
+    "id": 41,
+    "indonesia": "Saya sering tertukar namanya dengan nama kembarannya.",
+    "answer": "verwechseln A + (mit + D)",
+    "hint": "v..."
+  },
+  {
+    "id": 42,
+    "indonesia": "Mobil itu bertabrakan dengan sebuah truk.",
+    "answer": "zusammenstoßen + (mit + D)",
+    "hint": "z..."
+  },
+  {
+    "id": 43,
+    "indonesia": "Polisi mengajukan pertanyaan padanya tentang kejadian itu.",
+    "answer": "fragen A + (nach + D)",
+    "hint": "f..."
+  },
+  {
+    "id": 44,
+    "indonesia": "Saya marah akan sikapnya yang tidak sopan.",
+    "answer": "sich ärgern + (über + A)",
+    "hint": "si..."
+  },
+  {
+    "id": 45,
+    "indonesia": "Dia kesal akan kemacetan lalu lintas.",
+    "answer": "sich aufregen + (über + A)",
+    "hint": "si..."
+  },
+  {
+    "id": 46,
+    "indonesia": "Wartawan itu memberitakan tentang bencana alam.",
+    "answer": "berichten + (über + A)",
+    "hint": "b..."
+  },
+  {
+    "id": 47,
+    "indonesia": "Kami berdiskusi dengan dosen tentang tugas akhir.",
+    "answer": "diskutieren + (mit + D) + (über + A)",
+    "hint": "d..."
+  },
+  {
+    "id": 48,
+    "indonesia": "Saya mencari informasi tentang universitas itu.",
+    "answer": "sich informieren + (über + A)",
+    "hint": "si..."
+  },
+  {
+    "id": 49,
+    "indonesia": "Dia mengeluh akan gajinya yang rendah.",
+    "answer": "klagen + (über + A)",
+    "hint": "k..."
+  },
+  {
+    "id": 50,
+    "indonesia": "Semua orang tertawa tentang lelucon itu.",
+    "answer": "lachen + (über + A)",
+    "hint": "l..."
+  },
+  {
+    "id": 51,
+    "indonesia": "Saya memikirkan kembali tentang keputusan itu.",
+    "answer": "nachdenken + (über + A)",
+    "hint": "n..."
+  },
+  {
+    "id": 52,
+    "indonesia": "Saya berbicara dengan dokter tentang hasil tes.",
+    "answer": "sprechen + (mit + D) + (über + A)",
+    "hint": "s..."
+  },
+  {
+    "id": 53,
+    "indonesia": "Kami mengobrol dengan tetangga tentang rencana liburan.",
+    "answer": "sich unterhalten + (mit + D) + (über + A)",
+    "hint": "si..."
+  },
+  {
+    "id": 54,
+    "indonesia": "Saya heran akan kecerdasannya.",
+    "answer": "sich wundern + (über + A)",
+    "hint": "si..."
+  },
+  {
+    "id": 55,
+    "indonesia": "Dia berusaha keras untuk lulus ujian.",
+    "answer": "sich bemühen + (um + A)",
+    "hint": "si..."
+  },
+  {
+    "id": 56,
+    "indonesia": "Saya mendaftarkan diri untuk beasiswa itu.",
+    "answer": "sich bewerben + (um + A)",
+    "hint": "si..."
+  },
+  {
+    "id": 57,
+    "indonesia": "Saya memohon dia atas bantuannya.",
+    "answer": "bitten A + (um + A)",
+    "hint": "b..."
+  },
+  {
+    "id": 58,
+    "indonesia": "Ibu mengkhawatirkan kesehatan anaknya.",
+    "answer": "sich sorgen + (um + A)",
+    "hint": "si..."
+  },
+  {
+    "id": 59,
+    "indonesia": "Keluarga itu berduka akan kepergian sang nenek.",
+    "answer": "trauern + (um + A)",
+    "hint": "t..."
+  },
+  {
+    "id": 60,
+    "indonesia": "Keberhasilan proyek ini tergantung pada kerja sama tim.",
+    "answer": "abhängen + (von + D)",
+    "hint": "a..."
+  },
+  {
+    "id": 61,
+    "indonesia": "Dia memisahkan diri dari kelompok lamanya.",
+    "answer": "sich trennen + (von + D)",
+    "hint": "si..."
+  },
+  {
+    "id": 62,
+    "indonesia": "Karyanya membedakan diri dari karya seniman lain.",
+    "answer": "sich unterscheiden + (von + D)",
+    "hint": "si..."
+  },
+  {
+    "id": 63,
+    "indonesia": "Saya pamit diri dari tuan rumah sebelum pulang.",
+    "answer": "sich verabschieden + (von + D)",
+    "hint": "si..."
+  },
+  {
+    "id": 64,
+    "indonesia": "Para pengungsi kabur dari daerah konflik.",
+    "answer": "fliehen + (vor + D)",
+    "hint": "f..."
+  },
+  {
+    "id": 65,
+    "indonesia": "Anak itu cemas akan kegelapan.",
+    "answer": "sich fürchten + (vor + D)",
+    "hint": "si..."
+  },
+  {
+    "id": 66,
+    "indonesia": "Payung ini melindungi kita dari hujan.",
+    "answer": "schützen A + (vor + D)",
+    "hint": "s..."
+  },
+  {
+    "id": 67,
+    "indonesia": "Dokter mewarning pasiennya akan bahaya merokok.",
+    "answer": "warnen A + (vor + D)",
+    "hint": "w..."
+  },
+  {
+    "id": 68,
+    "indonesia": "Dia mengambil keputusan untuk pindah ke luar negeri.",
+    "answer": "sich entschließen + (zu + D)",
+    "hint": "si..."
+  },
+  {
+    "id": 69,
+    "indonesia": "Buku itu termasuk bagian dari koleksi langka perpustakaan.",
+    "answer": "gehören + (zu + D)",
+    "hint": "g..."
+  },
+  {
+    "id": 70,
+    "indonesia": "Saya memberi selamat padanya atas kelulusannya.",
+    "answer": "gratulieren D + (zu + D)",
+    "hint": "g..."
+  },
+  {
+    "id": 71,
+    "indonesia": "Dia membujuk temannya untuk ikut serta dalam acara itu.",
+    "answer": "überreden A + (zu + D)",
+    "hint": "ü..."
+  }
+]
